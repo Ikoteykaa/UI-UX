@@ -1,0 +1,329 @@
+<mxfile host="app.diagrams.net" pages="3">
+  <diagram name="Сторінка-1" id="rzqEEqqHV9jMdiTXz83t">
+    <mxGraphModel dx="1828" dy="579" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="gz_ee6---XQXxUMQP1dx-4" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=light-dark(#000000,#106A10);strokeColor=light-dark(#000000,#009900);fontColor=light-dark(#000000,#121212);" value="Старт:Головна,тап&lt;div&gt;&quot;Посадити дерево&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="80" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-5" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#000000,#003300);fillColor=light-dark(#FFFFFF,#CCFFCC);fontColor=light-dark(#000000,#121212);" value="Екран&quot;Посадити&quot;:&lt;br&gt;регіон і вид уже підставлено" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-7" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-9" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-3" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;gradientColor=none;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#B9E0A5,#FFD966);" value="Змінити&amp;nbsp;&lt;br&gt;регіон/вид ?" vertex="1">
+          <mxGeometry height="80" width="130" x="80" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-33" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-6" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#B9E0A5);strokeColor=light-dark(#003300, #002e00);fontColor=light-dark(#000000,#121212);" value="Вибір&lt;br&gt;регіону / виду" vertex="1">
+          <mxGeometry height="60" width="120" x="260" y="335" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-13" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-8" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="Тап&quot;Підтвердити&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-10" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="210" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-11" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="85" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-18" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-12" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-31" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#FFD966);" value="Користувач&lt;br&gt;увійшов?" vertex="1">
+          <mxGeometry height="80" width="120" x="85" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-32" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);">
+          <mxGeometry relative="1" x="0.3255" as="geometry">
+            <Array as="points">
+              <mxPoint x="-60" y="625" />
+              <mxPoint x="60" y="625" />
+              <mxPoint x="60" y="610" />
+              <mxPoint x="140" y="610" />
+            </Array>
+            <mxPoint x="-60" y="620" as="sourcePoint" />
+            <mxPoint x="150" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-14" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#FFFFFF,#003300);" value="Швидка&lt;br&gt;&amp;nbsp;реєстрація" vertex="1">
+          <mxGeometry height="60" width="120" x="-110" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-16" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="25" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-21" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#003300);fillColor=light-dark(#FFFFFF,#D3FFBB);" value="Оплата&lt;br&gt;(Google/Apple Pay,карта)" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="130" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-25" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-20" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-27" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.536;entryY=0.007;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;strokeColor=light-dark(#000000,#FFD966);fillColor=light-dark(#FFFFFF,#FFF2CC);fontColor=light-dark(#000000,#121212);" value="Платіж&amp;nbsp;&lt;br&gt;успішний ?" vertex="1">
+          <mxGeometry height="80" width="110" x="90" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-30" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontColor=light-dark(#000000,#121212);">
+          <mxGeometry relative="1" x="-0.0186" as="geometry">
+            <Array as="points">
+              <mxPoint x="272.5" y="850" />
+              <mxPoint x="350" y="850" />
+              <mxPoint x="350" y="580" />
+            </Array>
+            <mxPoint x="320" y="830" as="sourcePoint" />
+            <mxPoint x="145" y="580" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#000000,#003300);" value="Помилка:&lt;br&gt;&quot;Кошти не списано&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="212.5" y="770" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#000000,#003300);" value="Успіх: дерево у вашому лісі" vertex="1">
+          <mxGeometry height="60" width="120" x="85" y="820" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-24" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#106A10);fillColor=light-dark(#FFFFFF,#336600);" value="Сторінка дерева&lt;br&gt;(статус,фото ,мапа)" vertex="1">
+          <mxGeometry height="60" width="135" x="77.5" y="950" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-26" edge="1" parent="1" source="gz_ee6---XQXxUMQP1dx-23" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="gz_ee6---XQXxUMQP1dx-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-28" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#D5E8D4);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="205" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="gz_ee6---XQXxUMQP1dx-29" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="80" y="785" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="0Fn4j26KXwGwk6rwQrnY" name="Сторінка-2">
+    <mxGraphModel dx="859" dy="552" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-1" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="CjXVpMNbI6NQq0SthXJz-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=light-dark(#000000,#106A10);strokeColor=light-dark(#000000,#009900);fontColor=light-dark(#000000,#121212);" value="Старт: Вкладка&lt;div&gt;&quot;Карта&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="70" y="83" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-3" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-4" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="CjXVpMNbI6NQq0SthXJz-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=light-dark(#000000,#003300);fillColor=light-dark(#FFFFFF,#CCFFCC);fontColor=light-dark(#000000,#121212);" value="Пошук або тап по регіону" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-5" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="CjXVpMNbI6NQq0SthXJz-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-6" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;fontColor=light-dark(#000000,#121212);" target="CjXVpMNbI6NQq0SthXJz-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;gradientColor=none;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#B9E0A5,#FFD966);" value="Є рекомендовані&lt;br&gt;види?" vertex="1">
+          <mxGeometry height="80" width="130" x="70" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-34" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CjXVpMNbI6NQq0SthXJz-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#B9E0A5);strokeColor=light-dark(#003300, #002e00);fontColor=light-dark(#000000,#121212);" value="Empty State:&lt;br&gt;&quot;Рекомендацій ще немає&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="248" y="323" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-39" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CjXVpMNbI6NQq0SthXJz-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;Список:&quot;Рекомендовано для вашого регіону&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(18, 18, 18));&quot;&gt;&quot;&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="383" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-12" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="67.5" y="338" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-13" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="200" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-41" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CjXVpMNbI6NQq0SthXJz-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-42" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" x="0.5376" as="geometry">
+            <Array as="points">
+              <mxPoint x="-0.6" y="611" />
+              <mxPoint x="-0.6" y="358.5" />
+            </Array>
+            <mxPoint x="133" y="358.537163526492" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#FFD966);" value="Вид підходить?" vertex="1">
+          <mxGeometry height="80" width="120" x="73" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-43" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-18" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CjXVpMNbI6NQq0SthXJz-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#FFFFFF,#003300);" value="&quot;Посадити цей вид&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="22" y="571" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-22" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="133" y="644" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-29" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#106A10);fillColor=light-dark(#FFFFFF,#336600);" value="Потік 1:&lt;br&gt;підтвердження й оплата" vertex="1">
+          <mxGeometry height="60" width="135" x="67.5" y="790" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-35" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400.9" y="434" />
+              <mxPoint x="400.9" y="157.1" />
+            </Array>
+            <mxPoint x="135.46916640963832" y="157.12346267700195" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#B9E0A5);strokeColor=light-dark(#003300, #002e00);fontColor=light-dark(#000000,#121212);" value="&quot;Сусідні регеони&quot;&lt;br&gt;або&lt;br&gt;&quot;Повідомити мене&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="248" y="404" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-40" edge="1" parent="1" source="CjXVpMNbI6NQq0SthXJz-38" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="CjXVpMNbI6NQq0SthXJz-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;Деталі виду:&lt;br&gt;клімат,&lt;/span&gt;ґ&lt;span style=&quot;font-size: 10px;&quot;&gt;рунт,вода&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="75" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="CjXVpMNbI6NQq0SthXJz-44" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Інший регіон" vertex="1">
+          <mxGeometry height="30" width="60" x="397" y="368" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="D7h8d1DQS146-yX8VNTr" name="Сторінка-3">
+    <mxGraphModel dx="401" dy="483" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-27" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-2" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-2" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fillColor=light-dark(#000000,#106A10);strokeColor=light-dark(#000000,#009900);fontColor=light-dark(#000000,#121212);" value="Старт: вхід у Releaf(ПК)" vertex="1">
+          <mxGeometry height="60" width="130" x="206.6" y="63" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-28" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="479.0000000000001" y="243.0000000000001" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-29" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-7" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;gradientColor=none;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#B9E0A5,#FFD966);" value="Акаунт компанії Є?" vertex="1">
+          <mxGeometry height="80" width="130" x="206.6" y="163" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-30" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" x="0.0035" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="333.1" />
+              <mxPoint x="353.9" y="333.1" />
+              <mxPoint x="353.9" y="276" />
+            </Array>
+            <mxPoint x="271.2222198628717" y="276" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#B9E0A5);strokeColor=light-dark(#003300, #002e00);fontColor=light-dark(#000000,#121212);" value="Створення акаунту&lt;br&gt;(реквізити)" vertex="1">
+          <mxGeometry height="60" width="120" x="420" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-31" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-25">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;Дашборд компанії&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="211.6" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-12" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="194" y="234" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-13" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="395" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-36" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-37" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-16" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=light-dark(#FFFFFF,#FFF4C3);fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#FFD966);" value="Рахунок&lt;br&gt;оплачено ?" vertex="1">
+          <mxGeometry height="80" width="120" x="211.6" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-41" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-18" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#FFFFFF,#003300);" value="Дерева в&lt;br&gt;&amp;nbsp;&quot;Лісі компанії&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="211.6" y="659" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-19" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Ні" vertex="1">
+          <mxGeometry height="30" width="60" x="340" y="533" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-20" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="Так" vertex="1">
+          <mxGeometry height="30" width="60" x="204.1" y="627" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-21" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.terminator;whiteSpace=wrap;fontColor=light-dark(#000000,#121212);strokeColor=light-dark(#000000,#106A10);fillColor=light-dark(#FFFFFF,#336600);" value="Файл завантажено" vertex="1">
+          <mxGeometry height="60" width="135" x="205" y="828" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-42" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" x="-0.1255" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="697.6" />
+              <mxPoint x="368.6" y="697.6" />
+              <mxPoint x="368.6" y="635" />
+            </Array>
+            <mxPoint x="269.79225783302013" y="635" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-23" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=light-dark(#FFFFFF,#B9E0A5);strokeColor=light-dark(#003300, #002e00);fontColor=light-dark(#000000,#121212);" value="&quot;Очікує оплати&quot;&lt;br&gt;+e-mail-нагадування&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-33" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-25" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;&quot;Купити дерева&quot;&lt;br&gt;кількість і регіон&amp;nbsp;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="211.6" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-26" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=0;fontColor=light-dark(#000000,#B9E0A5);" value="після оплати&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="377" y="665" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-34" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#B9E0A5;fillColor=light-dark(#D5E8D4, #ccffcc);fontColor=light-dark(#000000,#121212);" value="&lt;span style=&quot;font-size: 10px;&quot;&gt;Оплата рахунку&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="211.6" y="453" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-43" edge="1" parent="1" source="ms-Cf_-Me3R26vAllsSp-40" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="ms-Cf_-Me3R26vAllsSp-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ms-Cf_-Me3R26vAllsSp-40" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fontColor=light-dark(#000000,#121212);fillColor=light-dark(#FFFFFF,#D3FFBB);strokeColor=light-dark(#FFFFFF,#003300);" value="&quot;Сертифікати та звіти &quot;:PDF або CSV" vertex="1">
+          <mxGeometry height="60" width="120" x="211.6" y="739" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
